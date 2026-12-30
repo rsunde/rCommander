@@ -11,8 +11,6 @@ Newest first. Each release on the [Releases page](https://github.com/rsunde/rCom
 
 ## 0.1.9
 
-<!-- Draft intro "nineteen" (docs/owner-notes/0.1.9-intro-draft.md), waiting for Sire's word. Once approved, take it out of this comment.
-
 *Nineteen.*
 
 It was a quiet November night. Two machines. One button. **Update all.**
@@ -50,8 +48,6 @@ So nineteen is about patience. And about saying so out loud.
 The fleet has still only been tested on two machines. It is allowed to dream bigger now.
 
 *Nineteen.*
-
--->
 
 ### In which the tray agent confesses
 
