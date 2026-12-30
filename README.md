@@ -65,6 +65,8 @@ rCommander keeps an index of your drives and keeps it current as files change.
 Type a name and the results are there while you are still typing, across the whole machine.
 Or across **every machine at once**: one box, each hit in its machine's colour, and the results behave like
 any folder (new, not yet tried on real machines).
+It can even look **inside** files on every machine, with the matching line shown beside each hit,
+and an Advanced form builds the search for you: name, type, size, date, folder and which machines.
 
 ![19 hits across the whole machine in 28 ms, with the photo preview beside them](docs/images/instant-search.png)
 
@@ -72,7 +74,10 @@ any folder (new, not yet tried on real machines).
 
 Grew up on **Total Commander**? **Midnight Commander**? **Far**? Live in **yazi**, **ranger**, **nnn**, **lf**,
 **vifm**? Prefer **Explorer**, **Directory Opus** or **VS Code**?
-Pick a personality and rCommander takes on its keys, panes and look.
+Pick a personality and rCommander takes on its keys, panes and look, right down to its colours.
+Or **design your own**: keys, bars, toolbars, theme and pane layout, with the whole window changing live as you go.
+Out of the box rCommander uses the keys of a Windows file manager: F5 copies, Shift with the arrows selects.
+Build your own menus of any command or script, too.
 And everything also works with the mouse alone.
 **Favourites** like Total Commander's hotlist, in groups, one star or Ctrl+D away.
 And a folder can keep its **own look**: the photos as big thumbnails, newest first, the downloads as a plain list.
@@ -92,12 +97,32 @@ converted on the fly, on the graphics card when there is one.
 E-books that remember your page. Word documents as real pages, with their margins, headers and footnotes;
 LibreOffice and RTF formatted on a white page. Markdown and HTML rendered, code highlighted the way GitHub does it,
 PDFs, photos with their camera details, music with its tags.
+Comic books (CBZ, CBR, CB7, CBT) and DjVu get a page reader, one page or two side by side.
+Videos let you pick the subtitles and the audio track, and one your browser cannot play is offered to mpv or VLC.
 How the viewer learnt all that: [The Long Read](https://github.com/rsunde/rCommander/wiki/The-Long-Read).
 Zip, 7z, tar and rar open like folders, and you can copy files **into** a zip as if it were one.
+Edit a file from inside an archive or from another computer, and **Copy back** puts your changes where it came from.
 
 ![An HEVC video playing in the browser, transcoded on the fly on the graphics card](docs/images/video-transcoding.png)
 
 ![A project README rendered with its table and highlighted code](docs/images/markdown-viewer.png)
+
+### Music you can see
+
+Play a song in the viewer and a **music visualizer** draws it live from the sound.
+Eleven styles, from a ring of glowing blocks and a soft glow wave to an old hi-fi receiver and LCD screens in blue,
+amber and green. Put it **above the player**, or **behind everything** and turn, zoom and move it where you like.
+The round styles and the fine bars give the left and right channels a half each, so a sound panned to one side
+shows on that side. It fades into whatever theme you use, dark or light, and holds still when your system asks
+for less motion. Music sent to speakers in another room has no visual yet.
+
+![The Halo visualizer: a ring of glowing blocks above the player, the controls to pick a style and where it sits](docs/images/visualizer-halo.png)
+
+![The amber LCD screen visualizer behind everything, tilted and zoomed, with sliders for X, Y, angle and zoom](docs/images/visualizer-behind-everything.png)
+
+![The Receiver visualizer on a light theme: green, olive and orange level bars on a pale page](docs/images/visualizer-light-theme.png)
+
+![The Glow wave visualizer: a bright cyan and violet wave of light above the player](docs/images/visualizer-glow-wave.png)
 
 ### Work that does not get in your way
 
@@ -107,7 +132,8 @@ Close the browser, restart the computer: the work carries on and finishes.
 
 ### See where your space went
 
-Treemaps, sunbursts and bar charts of any folder, in seconds.
+Treemaps, sunbursts and bar charts of any folder, in seconds. Ask whose files they are, and see the space per user (on Linux not tried yet).
+Folders show a size even where there is no index, counted from what you have opened.
 Find duplicates and clear them out safely. Take snapshots and see which folder grew since last month,
 or compare a folder with its copy on another machine.
 
@@ -119,6 +145,10 @@ Synchronise two folders, even on two computers. Multi-rename with counters, date
 Create and verify checksum files. Convert videos, audio and images. Watch a folder and run a script
 when files arrive. Play music to the speakers in any room. Install VS Code themes with one click.
 Write your own commands in JavaScript.
+See and change who may read and write a file or folder, on any of your computers, with a preview first and Undo after (the Linux side is not tried yet).
+Mount the partitions and USB sticks that sit unmounted (Linux), eject USB drives (Windows), and see the hidden partitions
+(not yet tried on real hardware). Copy in rCommander and paste in Dolphin, Nautilus or Explorer, and the other way round (tried on Linux so far).
+Open with… lists your desktop's apps for a file on Linux.
 
 ### Yours. Only yours.
 
@@ -216,7 +246,8 @@ Leave out `-Lan` / `--lan` if you only want to use rCommander on this one comput
 What it changes, and everything else step by step, is in the
 [**install and test guide**](docs/install-and-test-guide.md).
 
-The installer needs the .NET 10 runtime and offers to install it when it is missing.
+The installer needs the .NET 11 runtime (ASP.NET Core 11 or later) and offers to install it when it is missing.
+In LAN mode the Linux setup also offers to open the two firewall ports rCommander needs, and asks first.
 
 &nbsp;
 
