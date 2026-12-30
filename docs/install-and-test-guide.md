@@ -1089,6 +1089,11 @@ and Install mpv (Part 9 step 12), Music Assistant groups (Part 13 step 37).
 
 &nbsp;
 
+**Linux updates with a version manager's .NET**
+
+48. **.NET from a version manager (Linux, user install).** On a computer where `readlink -f "$(command -v dotnet)"` ends in something other than `dotnet` (with mise it ends in `mise`), update to 0.1.9, from inside rCommander (Step 4.1b) or by hand (Step 4.1). - [ ] The update finishes and rCommander answers. Run `grep ExecStart ~/.config/systemd/user/rcommander-agent.service`. - [ ] The first path ends in `/dotnet`, not in the version manager's name. Run `bash ~/.local/opt/rCommander/current/setup.sh status`. - [ ] The `dotnet` line shows the same path.
+49. **A .NET of its own goes first.** On the same computer, install the runtime with the "Anywhere" line of `README-INSTALL.md` section 1 (into `~/.dotnet`), unless the system already has .NET 11, and run the update by hand again. - [ ] The `ExecStart` line now starts `~/.dotnet/dotnet` (or the system's `dotnet`).
+
 ---
 
 ## Reporting
